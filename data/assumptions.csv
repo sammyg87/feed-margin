@@ -1,0 +1,4 @@
+assumption,value,description
+corn_basis_per_ton,45.0,"Freight & basis to deliver corn to the Central Valley, $/short ton over the global price"
+soymeal_basis_per_ton,35.0,"Freight & basis to deliver soybean meal, $/short ton over the global price"
+price_notice_days,30.0,Days of notice customers need before a price change
