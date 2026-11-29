@@ -1,5 +1,0 @@
-product,corn_pct,soymeal_pct,other_pct,base_other_cost_per_ton,base_conversion_cost_per_ton,target_margin_per_ton,base_tons
-Dairy lactating,0.45,0.25,0.3,260,32,78,18000
-Beef finisher,0.75,0.08,0.17,230,28,70,6000
-Poultry layer,0.6,0.25,0.15,420,36,95,4500
-Swine grower,0.68,0.24,0.08,380,34,88,2500
